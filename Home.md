@@ -28,10 +28,13 @@ pvコマンドがあるとddコマンドで書くときに進捗状況を表示�
 CentOS 7ならEPELからダウンロードできる。
 
 使用したイメージファイル名は以下のとおり:
+
 - NanoPi nanopi-neo2_sd_friendlycore-xenial_4.14_arm64_20191018.img
 - ZeroPi zeropi_sd_friendlycore-xenial_4.14_armhf_20191018.img
 
-    # pv zeropi_sd_friendlycore-xenial_4.14_armhf_20191018.img | dd of=/dev/M iflag=fullblock oflag=direct
+pv file.img | dd で書いてみる:
+
+    root# pv zeropi_sd_friendlycore-xenial_4.14_armhf_20191018.img | dd of=/dev/M iflag=fullblock oflag=direct
     232MiB 0:00:22 [10.3MiB/s] [==>                                ]  9% ETA 0:03:23
 
 ## ログイン
