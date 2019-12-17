@@ -5,6 +5,29 @@ Friendly Elec製のNanoPi NEO 2およびZeroPiを使う機会があったので
 
 ## メーカー FriendlyElecの情報ページ
 
-- Nannopi NEO2 http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO2
+- Nanopi NEO2 http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO2
 - ZeroPi http://wiki.friendlyarm.com/wiki/index.php/ZeroPi
+
+## セットアップ
+
+それぞれ以下のURLからイメージファイルをダウンロードして展開する。
+どちらも"International users please click on"と書かれている
+Google Driveから取得した(ダウンロード数制限があるようなので
+ダウンロードできなかった場合は翌日もう一度試す)。
+
+- NanoPi NEO 2 http://download.friendlyarm.com/nanopineo2 から NanoPi-NEO2-20191121.7z を取得
+- ZeroPi http://download.friendlyarm.com/zeropi から ZeroPi-20191113.7z を取得
+
+7zipファイルの展開は、libarchiveに入っているbsdtarを使うと
+tarインターフェイスで展開することができる。libarchiveパッケージは
+CentOS 7/8ならそれぞれのリポジトリにある。
+
+展開してでてきたイメージファイルをSDカードに書く。
+pvコマンドがあるとddコマンドで書くときに進捗状況を表示することが
+できる。pvコマンドはCentOS 8ならCentOS 8のリポジトリから、
+CentOS 7ならEPELからダウンロードできる。
+
+使用したイメージファイル名は以下のとおり:
+- NanoPi nanopi-neo2_sd_friendlycore-xenial_4.14_arm64_20191018.img
+- ZeroPi zeropi_sd_friendlycore-xenial_4.14_armhf_20191018.img
 
