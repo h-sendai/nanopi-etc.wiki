@@ -31,3 +31,15 @@ CentOS 7ならEPELからダウンロードできる。
 - NanoPi nanopi-neo2_sd_friendlycore-xenial_4.14_arm64_20191018.img
 - ZeroPi zeropi_sd_friendlycore-xenial_4.14_armhf_20191018.img
 
+    # pv zeropi_sd_friendlycore-xenial_4.14_armhf_20191018.img | dd of=/dev/M iflag=fullblock oflag=direct
+    232MiB 0:00:22 [10.3MiB/s] [==>                                ]  9% ETA 0:03:23
+
+## ログイン
+
+シリアル4ピンに115200 bpsが出ているのでシリアルUSB変換器をさしてPCに接続すると
+/dev/ttyUSB0を経由してログインできる。ログイン名: pi、パスワード: piに
+なっている。
+
+    # screen /dev/ttyUSB0 115200
+    screenでなくてもその他cu, kermit, minicomなどでも可
+
