@@ -3,6 +3,8 @@
 Friendly Elec製のNanoPi NEO 2およびZeroPiを使う機会があったので
 メモをまとめておく。
 
+![左ZeroPi, 右NanoPi Neo 2](wiki/images/nanopi-neo2-zeropi.jpg)
+
 ## メーカー FriendlyElecの情報ページ
 
 - Nanopi NEO2 http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO2
