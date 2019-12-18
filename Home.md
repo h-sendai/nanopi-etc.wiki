@@ -70,3 +70,12 @@ NTPの問い合わせに答えるようにするには/etc/chrony.confに以下�
 
     # Allow NTP client access from local network.
     allow 192.168.10.0/24
+
+## ssh
+
+sshサーバーは起動しているのでIPアドレスを割り当てればsshを使って
+ログインできる。
+
+ホストキーはすでに入っているが、日付をみるとimgファイルに入っていた
+もののようなので一度消して生成しなおしたほうがよい。
+
