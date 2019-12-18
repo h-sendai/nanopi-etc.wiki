@@ -46,3 +46,27 @@ pv file.img | dd で書いてみる:
     # screen /dev/ttyUSB0 115200
     screenでなくてもその他cu, kermit, minicomなどでも可
 
+## IPアドレスの設定
+
+x86_64のDebian, Ubuntu同様、/etc/network/interfacesを編集して固定IPアドレスを
+セットすることができる。
+
+    auto eth0
+    iface eth0 inet static
+        address 192.168.10.151/24
+
+## 時刻
+
+電池でバックアップされた時計がついていないので起動時には2016年の時刻が
+設定されている。NTP pool ubuntu.pool.ntp.orgにアクセスできる環境なら
+起動時に時刻がセットされる。
+
+プライベートネットワークでもNTPサーバーが動いているPCと通信できれば
+起動時に時刻がセットされる。
+
+CentOS 7,8 でのデフォルトのNTPサーバーはchronydで、他ホストからの
+NTPの問い合わせに答えるようにするには/etc/chrony.confに以下の行を
+追加する。
+
+    # Allow NTP client access from local network.
+    allow 192.168.10.0/24
